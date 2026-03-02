@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AppIMC.MainPage">
+
+    <StackLayout Spacing="10"
+                 Margin="10">
+
+        <Label Text="Calculadora IMC"/>
+        <Label Text="Insira seu peso: "/>
+        <Entry x:Name="txtPeso"
+               Placeholder="Peso em kg"/>
+
+        <Label Text="Insira sua altura: "/>
+        <Entry x:Name="txtAltura"
+               Placeholder="Altura em metros"/>
+        <Button Text="Calcular"
+                Clicked="btnCalcular_Clicked"/>
+    </StackLayout>
+
+</ContentPage>
